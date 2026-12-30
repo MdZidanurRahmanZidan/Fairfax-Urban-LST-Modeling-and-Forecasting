@@ -1,0 +1,13 @@
+/work/
+/raw/
+/figures/
+/.venv*/
+__pycache__/
+*.pyc
+*.zip
+*.npy
+*.npz
+*.gz
+*.tif
+*.gpkg
+.env
